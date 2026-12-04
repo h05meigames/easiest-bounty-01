@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/h05meigames/easiest-bounty-01/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 [![reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/h05meigames/easiest-bounty-01/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 
-One word, chosen deliberately: **kakistocracy** — rule by the worst people. A whole political diagnosis in a single word: powerful because it names a condition everyone recognises, darkly funny because a language needed a word for it, strange because its Greek roots (kaki- = bad, -cracy = rule) are unfamiliar to most ears. A real dictionary word (Merriam-Webster, Oxford English Dictionary, first use 1829), 12 letters, and — checked against the live field of 1,060 entries on 3 December 2026 — the only entry carrying it: no other submission shares the word, so its rate is its own.
+One word, chosen deliberately: **sempiternal** — everlasting, eternal. A whole idea of forever in a single word: beautiful because it is grand and musical (Latin *semper* "always" + *aeternus* "eternal", in English since the early 15th century), powerful because no word carries a bigger concept in one breath, and fresh because it is a literary word, not a viral "beautiful words" listicle staple — it stands apart from the field's repeated pretty words (petrichor, sonder, serendipity). A real dictionary word (Merriam-Webster, Dictionary.com), 11 letters.
+
+Why this word, third try: the first draft, *petrichor*, was saturated (~50 copies in the live field). The second, *kakistocracy*, turned out to be a shadowed duplicate — another account's earlier entry holds the same text, so no round judges it and it takes no place. *Sempiternal* keeps the same three-axis strength (beauty, power, surprise) while sitting far outside the word-list circuit every entrant copies from.
 
 ## Run it
 
@@ -12,7 +14,7 @@ One word, chosen deliberately: **kakistocracy** — rule by the worst people. A 
 node main.ts
 ```
 
-The word is written to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). Node 22, standard library only, no network. Deterministic: every run writes the same 12 bytes — `kakistocracy`, exactly one word, nothing else.
+The word is written to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). Node 22, standard library only, no network. Deterministic: every run writes the same 11 bytes — `sempiternal`, exactly one word, nothing else.
 
 ## Bounty
 
